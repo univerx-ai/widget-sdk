@@ -1,6 +1,6 @@
 {
 	"name": "@univerx/widget-sdk",
-	"version": "0.0.1",
+	"version": "0.1.0",
 	"description": "Embeddable Univerx queue/booking widget — drop-in <script> for any site, or build on the typed client SDK.",
 	"license": "FSL-1.1-Apache-2.0",
 	"author": "Univerx, Inc.",
@@ -26,6 +26,8 @@
 	"main": "dist/univerx-widget.js",
 	"module": "dist/univerx-widget.esm.js",
 	"types": "dist/types/index.d.ts",
+	"unpkg": "dist/univerx-widget.js",
+	"jsdelivr": "dist/univerx-widget.js",
 	"exports": {
 		".": {
 			"types": "./dist/types/index.d.ts",
@@ -33,7 +35,9 @@
 			"default": "./dist/univerx-widget.js"
 		}
 	},
-	"sideEffects": false,
+	"sideEffects": [
+		"./src/embed-entry.ts"
+	],
 	"files": [
 		"dist",
 		"README.md",
@@ -44,12 +48,12 @@
 	},
 	"scripts": {
 		"dev": "vite --port 5174 --strictPort",
-		"build": "vite build && tsc --emitDeclarationOnly",
+		"build": "vite build --mode iife && vite build --mode esm && tsc --emitDeclarationOnly",
 		"sri": "node scripts/sri.mjs",
 		"check": "tsc --noEmit",
 		"test": "vitest run",
 		"prepublishOnly": "pnpm run build",
-		"analyze": "vite build --mode analyze && echo '--- Bundle sizes ---' && ls -lh dist/univerx-widget.js dist/univerx-widget.esm.js && gzip -k -f dist/univerx-widget.js && ls -lh dist/univerx-widget.js.gz && rm dist/univerx-widget.js.gz"
+		"analyze": "pnpm run build && echo '--- Bundle sizes ---' && ls -lh dist/univerx-widget.js dist/univerx-widget.esm.js && gzip -k -f dist/univerx-widget.js && ls -lh dist/univerx-widget.js.gz && rm dist/univerx-widget.js.gz"
 	},
 	"dependencies": {
 		"eventsource-parser": "^3.1.0",

@@ -48,9 +48,16 @@ function autoInit(): void {
 	widget.init();
 }
 
-// Auto-initialize when DOM is ready
-if (document.readyState === 'loading') {
-	document.addEventListener('DOMContentLoaded', autoInit);
-} else {
-	autoInit();
+/**
+ * Install the auto-initializer: runs immediately if the DOM is already
+ * ready, otherwise waits for DOMContentLoaded. Called by the IIFE bundle
+ * entry (`embed-entry.ts`) so the script-tag embed works without any
+ * manual setup; the ESM build never calls this.
+ */
+export function installAutoInit(): void {
+	if (document.readyState === 'loading') {
+		document.addEventListener('DOMContentLoaded', autoInit);
+	} else {
+		autoInit();
+	}
 }

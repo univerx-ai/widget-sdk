@@ -25,7 +25,7 @@ Widgets**:
 
 ```html
 <script
-	src="https://cdn.jsdelivr.net/npm/@univerx/widget-sdk@1/dist/univerx-widget.js"
+	src="https://cdn.jsdelivr.net/npm/@univerx/widget-sdk@0/dist/univerx-widget.js"
 	data-widget-key="wk_live_xxxxxxxx"
 	async
 	defer
@@ -50,7 +50,7 @@ refuses a tampered bundle. Generate the hash with `pnpm build && pnpm sri`:
 
 ```html
 <script
-	src="https://cdn.jsdelivr.net/npm/@univerx/widget-sdk@1.0.0/dist/univerx-widget.js"
+	src="https://cdn.jsdelivr.net/npm/@univerx/widget-sdk@0.1.0/dist/univerx-widget.js"
 	integrity="sha384-…"
 	crossorigin="anonymous"
 	data-widget-key="wk_live_xxxxxxxx"
