@@ -37,7 +37,7 @@ The bundle auto-initializes from its own `data-*` attributes:
 | Attribute            | Default                  | Description                         |
 | -------------------- | ------------------------ | ----------------------------------- |
 | `data-widget-key`    | _(required)_             | Public widget key (`wk_…`)          |
-| `data-api-url`       | `https://api.univerx.io` | API base URL (self-hosted backends) |
+| `data-api-url`       | `https://api.univerx.ai` | API base URL (self-hosted backends) |
 | `data-position`      | `bottom-right`           | `bottom-right` \| `bottom-left`     |
 | `data-primary-color` | from widget theme        | CSS color for the bubble/accents    |
 | `data-greeting`      | from widget theme        | Greeting text shown on open         |
@@ -101,7 +101,7 @@ Only one instance mounts per page; constructing a second destroys the first.
 ```ts
 interface WidgetConfig {
 	widgetKey: string; // required, `wk_…`
-	apiUrl?: string; // default https://api.univerx.io
+	apiUrl?: string; // default https://api.univerx.ai
 	position?: 'bottom-right' | 'bottom-left';
 	greeting?: string;
 	primaryColor?: string; // any CSS color

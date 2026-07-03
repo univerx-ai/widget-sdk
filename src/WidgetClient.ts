@@ -27,7 +27,7 @@ import {
 } from './appointments/manageLink';
 import { resolveStrings } from './i18n';
 
-const DEFAULT_API_URL = 'https://api.univerx.io';
+const DEFAULT_API_URL = 'https://api.univerx.ai';
 const DEFAULT_POSITION = 'bottom-right' as const;
 const DEFAULT_PRIMARY_COLOR = '#4F46E5';
 const DEFAULT_GREETING = 'Hi there! How can we help you?';

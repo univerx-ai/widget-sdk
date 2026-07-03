@@ -5,7 +5,7 @@ export type WidgetPosition = 'bottom-right' | 'bottom-left';
 export interface WidgetConfig {
 	/** Public widget key from the Univerx admin panel (`wk_…`). */
 	widgetKey: string;
-	/** Base URL for the Univerx API (defaults to https://api.univerx.io) */
+	/** Base URL for the Univerx API (defaults to https://api.univerx.ai) */
 	apiUrl?: string;
 	/** Screen corner where the bubble appears */
 	position?: WidgetPosition;

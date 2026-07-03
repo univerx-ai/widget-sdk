@@ -268,7 +268,7 @@ export class WidgetPanel {
 		const footer = document.createElement('div');
 		footer.className = 'footer';
 		const link = document.createElement('a');
-		link.href = 'https://univerx.io';
+		link.href = 'https://univerx.ai';
 		link.target = '_blank';
 		link.rel = 'noopener noreferrer';
 		link.textContent = 'Powered by Univerx';

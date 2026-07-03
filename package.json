@@ -1,6 +1,6 @@
 {
 	"name": "@univerx/widget-sdk",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Embeddable Univerx queue/booking widget — drop-in <script> for any site, or build on the typed client SDK.",
 	"license": "FSL-1.1-Apache-2.0",
 	"author": "Univerx, Inc.",
